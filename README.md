@@ -5,6 +5,13 @@
 - The user can edit a JSON file to include their own academic and professional information, and have it rendered neatly and clearly into a web page. 
 - I wanted to display my own CV as a webpage in the style that I prefer when using DOCX files converted to PDF. The eventual aim is for it to be able to take two versions of my CV; as a developer, and my former career as a teacher. The data would be different, but the style and formatting would look the same.
 
+## Screenshots
+
+<div>
+  <img src="CV-thumbnail-1.png" width="500" style="display:block;">
+  <img src="CV-thumbnail-2.png" width="500" style="display:block;">
+</div>
+
 ## Features
 
 The project consists of an HTML file which provides the structure of the CV page, a CSS file which creates a grid style of grey and white boxes in which table data is displayed, a JSON file consisting of nested key-value pairs comprising the user's CV data, and a JavaScript program which runs when the HTML file is loaded, retrieving data from the JSON file using the Fetch API which then populates the HTML file.
