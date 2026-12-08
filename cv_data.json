@@ -1,0 +1,34 @@
+{
+    "name" : "Andrew Waddington",
+    "picture" : "11.jpg",
+    "summary" : "UK-qualified English Teacher with over 15 years’ experience teaching adult and teenage learners, IELTS preparation and business English. Experienced in academic writing, speaking development and exam-focused skills training.",
+    "education" : [
+        {"qualification" : "Cert Ed (Post-Compulsory Education & Training – DTTLS)", "description" : "Generic teaching qualification", "institution" : "Bradford College", "location" : "United Kingdom", "year" : "2012"},
+        {"qualification": "Additional Diploma in Teaching English (Lifelong Learning Sector)", "description" : "ESOL teaching qualification", "institution" : "Bradford College", "location" : "United Kingdom", "year" : "2010"},
+        {"qualification" : "CELTA", "description" : "English teaching qualification", "institution" : "AVO-Bell School of English", "location": "Sofia, Bulgaria", "year": "2007"},
+        {"qualification": "BSc (Hons) Cybernetics and Virtual Worlds", "description" : "The study of control systems through computing and networks", "institution" : "University of Bradford", "location" : "United Kingdom", "year" : "2005"}
+    ],
+    "teaching_experience" : [
+        {"date_range" : "2013 to date", "role" : "Private English Instructor and IELTS Specialist", "responsibilities" : "• Deliver Academic, Business and Professional English programmes to adult learners and senior managers.<br>• Design and deliver structured IELTS preparation courses (Academic & General).<br>• Provide advanced speaking and writing coaching up to CEFR C2.<br>• Support measurable improvement in exam performance and communication skills.<br>• Deliver face-to-face and online instruction using digital platforms.", "organisation" : "Self-employed", "location" : ""},
+        {"date_range" : "2023 - 2024", "role" : "ESL Teacher", "responsibilities" : "Delivered business and general English to adults from pre-intermediate to proficiency level. <br>CEFR A2 to C2. Online format.", "organisation" : "Language Link", "location" : "Moscow, Russia"},
+        {"date_range" : "2023", "role" : "ESL Teacher", "responsibilities" : "Delivered general English to adults. CEFR A2 to B2. Offline format.", "organisation" : "Speak Now Languages", "location" : "Ko Samui, Thailand"},
+        {"date_range" : "2015 - 2023 <br>2013 - 2014", "role" : "ESL Teacher", "responsibilities" : "Teach business and general English to adults from pre-intermediate to proficiency level. \nCEFR A2 to C2.", "organisation" : "Globus Languages", "location" : "Moscow, Russia"},
+        {"date_range" : "2014 - 2015", "role" : "ESL Teacher", "responsibilities" : "• Taught General English to vocational students specialising in Hospitality and Tourism (CEFR A0–A2).<br>• Designed skills-based curriculum materials and internal assessments.<br>• Monitored learner progress and supported structured skills development.<br>• Delivered instruction within a formal vocational college environment.", "organisation" : "Niagara College", "location" : "Taif, Saudi Arabia"},
+        {"date_range" : "2009 - 2013", "role" : "ESOL Lecturer", "responsibilities" : "• Delivered ESOL and employability-focused English to post-16 learners (Pre-entry to CEFR A2).<br>• Prepared students for Cambridge and City & Guilds ESOL qualifications.<br>• Designed structured lesson plans and internal assessment materials.<br>• Acted as assessor and Internal Verifier for City & Guilds awards.<br>• Contributed to departmental quality assurance processes.", "organisation" : "Bradford College", "location" : "United Kingdom"},
+        {"date_range" : "2009", "role" : "ESL Teacher", "responsibilities" : "Responsibilities: teach intermediate and pre-intermediate level teenage and young adult students on a summer school.", "organisation" : "MM Oxford Study Services", "location" : "Hertford College, Oxford, <br>United Kingdom"}
+    ],
+    "professional_development" : [
+        {"date_range" : "2013 - 2014<br>2015 - 2023", "training" : "<strong>Weekly staff development sessions</strong>", "description" : "Topics included Dogme Language Teaching, Using Video in the Classroom, Business Contexts, Curriculum Development, Online Learning."},
+        {"date_range" : "2015", "training" : "<strong>English in TVET</strong> (Technical and Vocational Education and Training)", "description" : "This course comprised the following; teaching strategies, strategies to use CEFR and PET effectively, skills development to promote written and spoken language, context of learning English for Arabic speakers, low level literacy skills, strategies to build vocabulary, giving feedback to students."},
+        {"date_range" : "2012", "training" : "<strong>City and Guilds Assessor/Internal Verifier training</strong>", "description" : ""},
+        {"date_range" : "2011", "training" : "<strong>Classroom management training</strong> for teachers working with 16–18-year-olds.<br><strong>NOCN assessment training</strong> - design and delivery of assessments for NOCN courses.", "description" : ""},
+        {"date_range" : "2010", "training" : "<strong>Cambridge ESOL Skills for Life interlocutor training</strong>", "description" : ""}
+    ],
+    "further_education" : [
+        {"year" : "1999", "qualification" : "NDip Musical Instrument Technology", "description" : "Manufacture and repair of electric guitars; in particular, the construction of a bass guitar.", "institution" : "Leeds College of Music", "location" : "United Kingdom"}
+    ],
+    "IT_skills" : "• Interactive whiteboards in teaching<br>• VLEs: Acadox, Moodle<br>• Online whiteboards and collaboration tools: Figma, Miro<br>• Microsoft Windows, Microsoft Office, Mac OS",
+    "licenses" : "Clean UK Driving License<br>Full UK amateur radio license",
+    "languages" : "Russian A2",
+    "interests" : "<strong>• Music</strong> - I have been active as a guitarist and bassist in various bands in the UK and Russia <br><strong>• Travel</strong> - Eastern Europe, Russia, the Caucasus, the Middle East, and Asia"
+}

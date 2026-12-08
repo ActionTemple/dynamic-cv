@@ -1,0 +1,69 @@
+html {
+    font-family: Arial, sans-serif;
+}
+
+.top-boxes {
+    display: grid;
+    grid-template-columns: auto 300px;
+    align-items: start;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+
+
+.summary {
+    font-size: 24px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.flex-container {
+    display: flex;
+    gap: 15px; /* Adds clean spacing between the boxes */
+}
+
+.name {
+    flex: 1; /*Makes all boxes take up equal width */
+    padding: 20px;
+    font-size: 38px;
+    font-weight: bold;
+    /*border: 2px solid black;*/
+    /*background-color: lightblue;*/
+}
+
+.picture {
+    /* flex: 1; Makes all boxes take up equal width */
+    padding: 20px;
+    /*background-color: lightblue;*/
+}
+.table-heading {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.grey-table {
+    background-color: lightgrey;
+    display: grid;
+    padding: 10px;
+    grid-row-gap: 10px;
+    grid-template-columns: 130px auto 250px;
+    }
+.white-table-2-col {
+    background-color: white;
+    display: grid;
+    padding: 10px;
+    grid-row-gap: 10px;
+    grid-template-columns: 130px auto;
+}
+.white-table {
+    background-color: white;
+    display: grid;
+    padding: 10px;
+    grid-row-gap: 10px;
+    grid-template-columns: 130px auto 250px;
+    }
+.grid-item {
+    text-align: left;
+    padding: 20px;
+}
