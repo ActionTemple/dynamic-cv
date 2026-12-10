@@ -4,12 +4,13 @@
 - This project renders a CV from a JSON file into an HTML document.
 - The user can edit a JSON file to include their own academic and professional information, and have it rendered neatly and clearly into a web page. 
 - I wanted to display my own CV as a webpage in the style that I prefer when using DOCX files converted to PDF. The eventual aim is for it to be able to take two versions of my CV; as a developer, and my former career as a teacher. The data would be different, but the style and formatting would look the same.
+- You can view the CV webpage [here](https://actiontemple.github.io/cv/teacher_cv.html "Hover tooltip text")
 
 ## Screenshots
 
 <div>
-  <img src="CV-thumbnail-1.png" width="500" style="display:block;">
-  <img src="CV-thumbnail-2.png" width="500" style="display:block;">
+  <a href="https://actiontemple.github.io/cv/teacher_cv.html"><img src="CV-thumbnail-1.png" width="500" style="display:block;"></a>
+  <a href="https://actiontemple.github.io/cv/teacher_cv.html"><img src="CV-thumbnail-2.png" width="500" style="display:block;"></a>
 </div>
 
 ## Features
